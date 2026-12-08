@@ -1,59 +1,59 @@
 # 🏥 Healthcare Cost & Patient Treatment Analysis
 
-A data analytics project analyzing patient data to understand healthcare billing, patient distribution, admission patterns, insurance-provider billing, and length of stay.
+A data analytics project analyzing hospital patient records to understand medical billing, patient counts, admission types, insurance billing, and length of hospital stay.
 
-**Tools:** Python | SQL | Excel | Power BI
+**Tools:** Python | MySQL | Excel | Power BI
 
-> **Note:** This project uses a synthetic healthcare dataset for analytical purposes.
+> **Note:** This project uses a practice healthcare dataset for analysis.
 
 ---
 
 ## 📊 Project Overview
 
-This project follows an end-to-end data analytics workflow:
+This project follows a simple step-by-step data analysis process:
 
-**Data Cleaning → EDA → SQL Analysis → Excel Analysis → Power BI Dashboard → Insights**
+**Data Cleaning → Exploring Data (EDA) → MySQL Analysis → Excel Analysis → Power BI Dashboard → Key Findings**
 
-The analysis focuses on patient volume, billing patterns, admission types, insurance providers, and treatment duration.
+The goal is to see how patient numbers, hospital stay lengths, insurance providers, and admission types affect total billing.
 
 ---
 
-## ❓ Business Questions
+## ❓ Questions Answered
 
 - Which medical conditions have the highest total billing?
-- Which medical conditions have the highest patient count?
+- Which medical conditions have the most patients?
 - Which insurance providers have the highest total billing?
 - Which admission types have the highest total billing?
-- How are patients distributed across admission types?
-- How does average billing vary with length of stay?
+- How are patients divided across different admission types?
+- How does average billing change based on how many days a patient stays?
 
 ---
 
 ## 🧹 Data Cleaning
 
-Data was cleaned using **Python and Pandas**.
+Data was cleaned using **Python**:
 
 - Removed **534 duplicate records**
 - Removed **106 invalid records with negative billing amounts**
-- Checked missing values
-- Validated admission and discharge dates
-- Created the **Length of Stay** column
-- Final dataset: **54,860 rows × 16 columns**
+- Checked for missing values
+- Checked admission and discharge dates
+- Created a **Length of Stay** column (in days)
+- Final clean dataset: **54,860 rows × 16 columns**
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🛠️ Tools Used
 
-- **Python:** Pandas, NumPy, Matplotlib
-- **SQL:** Aggregations, JOINs, CTEs, Window Functions, CASE
-- **Excel:** Pivot Tables, Data Cleaning, Conditional Formatting
-- **Power BI:** DAX, KPI Cards, Charts, Slicers, Dashboard
+- **Python** — Data cleaning and exploring trends
+- **MySQL** — Querying and summarizing patient and billing data
+- **Excel** — Pivot tables, data checks, and formatting
+- **Power BI** — Building an interactive dashboard with DAX, KPI cards, charts, and filters
 
 ---
 
 ## 📈 Power BI Dashboard
 
-The dashboard includes:
+The dashboard tracks:
 
 - Total Patients
 - Total Billing
@@ -72,21 +72,21 @@ The dashboard includes:
 
 ---
 
-## 💡 Key Insights
+## 💡 Key Findings
 
-- **Arthritis** had the highest patient count with **9,207 patients**.
-- **Asthma** had the lowest patient count with **9,077 patients**.
-- **Elective admissions** had the highest patient count with **18,437 patients**.
-- The average billing amount was approximately **25,594.63**.
-- The average length of stay was approximately **15.50 days**.
-- Billing amounts ranged from approximately **9.24 to 52,764.28**.
+- **Most Common Condition:** **Arthritis** had the highest number of patients (**9,207 patients**).
+- **Least Common Condition:** **Asthma** had the lowest number of patients (**9,077 patients**).
+- **Top Admission Type:** **Elective admissions** had the highest patient count (**18,437 patients**).
+- **Average Billing:** Approximately **25,594.63** per patient.
+- **Average Hospital Stay:** Approximately **15.50 days**.
+- **Billing Range:** Ranged from approximately **9.24 to 52,764.28**.
 
 ---
 
 ## 📁 Project Files
 
-- `Healthcare_Cost_Patient_Treatment_Analysis.ipynb` — Python analysis
-- `healthcare_analysis.sql` — SQL analysis
+- `Healthcare_Cost_Patient_Treatment_Analysis.ipynb` — Python data cleaning and exploration
+- `healthcare_analysis.sql` — MySQL queries
 - `Healthcare_Cost_Patient_Treatment_Analysis.xlsx` — Excel analysis
 - `Healthcare_Cost_Patient_Treatment_Analysis.pbix` — Power BI dashboard
 - `Dashboard.png` — Dashboard preview
